@@ -227,6 +227,7 @@ These are visual tests. I have not separately verified numerical perspective-cor
 
 ## 7. References
 
-- Lecture notes: Normal Vector, Z-Buffer, Lighting, and Flat / Gouraud / Phong Shading.
-- [Computer Graphics Lab 4 assignment instructions](https://hackmd.io/@lab31718/ncu-cg/%2FqDroxBhZReCDMGJJO3z2Lg)
-- Provided Processing Lab 4 template, OBJ models, and texture images.
+- Computer Graphics course materials and lecture notes
+- Supplementary Computer Graphics notes provided by a senior student (Lighting and Shading)
+- [Computer Graphics Lab 4 Assignment Instructions](https://hackmd.io/@lab31718/ncu-cg/%2FqDroxBhZReCDMGJJO3z2Lg)
+
