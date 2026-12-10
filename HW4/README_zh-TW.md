@@ -228,6 +228,7 @@ Flat Shading 可看出三角形之間的色差；Gouraud Shading 呈現平滑漸
 
 ## 七、參考資料
 
-- 課堂筆記：Normal Vector、Z-Buffer、Lighting、Flat / Gouraud / Phong Shading
+- 電腦圖學課程講義及上課筆記
+- 學長提供的電腦圖學補充筆記（Lighting、Shading）
 - [Computer Graphics Lab 4 作業說明](https://hackmd.io/@lab31718/ncu-cg/%2FqDroxBhZReCDMGJJO3z2Lg)
-- 助教提供的 Processing Lab 4 Template、OBJ 模型及紋理圖片
+
